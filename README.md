@@ -1,4 +1,4 @@
-<h1 align="center">Beginner Level Data Science Projects</h1>
+<h1 align="center">Comprehensive Data Science & Machine Learning Projects</h1>
 
 <p align="center">
   <img src="assets/data-science.png" alt="Project Overview" width="150">
@@ -6,169 +6,62 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
-  <a href="https://github.com/tkarim45/Beginner-Data-Science-Projects/stargazers"><img src="https://img.shields.io/github/stars/tkarim45/Beginner-Data-Science-Projects" alt="Stars"></a>
-  <a href="https://github.com/tkarim45/Beginner-Data-Science-Projects/network/members"><img src="https://img.shields.io/github/forks/tkarim45/Beginner-Data-Science-Projects" alt="Forks"></a>
-  <a href="https://github.com/tkarim45/Beginner-Data-Science-Projects/issues"><img src="https://img.shields.io/github/issues/tkarim45/Beginner-Data-Science-Projects" alt="Issues"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
 </p>
 
 <p align="center">
-  A curated collection of beginner-friendly data science projects with real datasets, clear explanations, and working code. Learn by building.
+  A massive, curated collection of beginner-to-advanced data science projects. These projects use real-world datasets and feature clear explanations, data preprocessing, exploratory data analysis, and machine learning/deep learning model implementations.
 </p>
 
 ---
 
-## Table of Contents
+## 📖 What is this repository?
 
-- [Why This Repo?](#why-this-repo)
-- [Learning Path](#learning-path)
-- [All Projects](#all-projects)
-- [Getting Started](#getting-started)
-- [Contributing](#contributing)
-- [License](#license)
+This repository is a goldmine for **data science enthusiasts, students, and professionals** looking to practice and hone their skills. Data Science is best learned by doing, and this repo provides a massive variety of real-world use cases. 
 
-## Why This Repo?
+Here, you will find projects covering:
+- **Data Cleaning and Preprocessing:** Handling missing values, encoding categorical features, scaling.
+- **Exploratory Data Analysis (EDA):** Visualizing distributions, finding correlations, and gathering insights.
+- **Machine Learning (ML):** Building models using algorithms like Random Forests, XGBoost, SVMs, Logistic Regression, etc.
+- **Deep Learning (DL):** Utilizing Neural Networks for complex pattern recognition.
+- **Natural Language Processing (NLP):** Analyzing text data, sentiment analysis, spam detection.
+- **Computer Vision (CV):** Object detection, face recognition, and medical image analysis.
 
-This repository is designed for **anyone getting started with data science** -- students, career switchers, and self-learners. Each project is a standalone Jupyter notebook that you can clone and run immediately.
+## 🚀 How to use this repository?
 
-You will learn:
-- **Data Cleaning and Preprocessing** -- preparing real-world messy data
-- **Exploratory Data Analysis** -- visualizations and statistical insights
-- **Machine Learning** -- classification, regression, and anomaly detection
-- **Deep Learning** -- CNNs, transfer learning, and NLP models
-- **Computer Vision** -- detection, recognition, and pose estimation
+1. **Pick a Domain/Category:** Browse through the categories below (e.g., NLP, Finance, Healthcare) and find a project that interests you.
+2. **Clone the Repository:**
+   ```bash
+   git clone https://github.com/tkarim45/Beginner-Data-Science-Projects.git
+   cd Beginner-Data-Science-Projects
+   ```
+3. **Navigate to the Project:**
+   ```bash
+   cd "Name of the Project"
+   ```
+4. **Install Requirements:** (If a `requirements.txt` is available)
+   ```bash
+   pip install -r requirements.txt
+   ```
+5. **Run the Notebooks:** Open the Jupyter Notebooks inside the folder to see the code, run it cell by cell, and experiment with the models!
+   ```bash
+   jupyter notebook
+   ```
 
-## Learning Path
+---
 
-Start from the top and work your way down. Projects are ordered by difficulty within each level.
+## 📂 All Projects Categorized
 
-### Level 1 -- Fundamentals
+### Healthcare & Medical\n\n| Project Name | Link |\n|--------------|------|\n| Alzheimer Detection | [Alzheimer Detection](Alzheimer%20Detection) |\n| Breast Cancer Wisconsin | [Breast Cancer Wisconsin](Breast%20Cancer%20Wisconsin) |\n| Diabetes Prediction | [Diabetes Prediction](Diabetes%20Prediction) |\n| Eye Disease Detection | [Eye Disease Detection](Eye%20Disease%20Detection) |\n| Heart Failure Prediction | [Heart Failure Prediction](Heart%20Failure%20Prediction) |\n| Parkinsons Disease Detection | [Parkinsons Disease Detection](Parkinsons%20Disease%20Detection) |\n| Stroke Prediction | [Stroke Prediction](Stroke%20Prediction) |\n| Thyroid Disease Classification | [Thyroid Disease Classification](Thyroid%20Disease%20Classification) |\n\n### Computer Vision & Image Processing\n\n| Project Name | Link |\n|--------------|------|\n| Face Detection | [Face Detection](Face%20Detection) |\n| Face Recognition | [Face Recognition](Face%20Recognition) |\n| Gender Classification | [Gender Classification](Gender%20Classification) |\n| Object Detection | [Object Detection](Object%20Detection) |\n| Pose Estimation | [Pose Estimation](Pose%20Estimation) |\n| Robotics and Computer Integrated Manufacturing | [Robotics and Computer Integrated Manufacturing](Robotics%20and%20Computer%20Integrated%20Manufacturing) |\n\n### Natural Language Processing (NLP)\n\n| Project Name | Link |\n|--------------|------|\n| AirBnb reviews Sentimental Analysis | [AirBnb reviews Sentimental Analysis](AirBnb%20reviews%20Sentimental%20Analysis) |\n| Cyber-Bullying Prediction | [Cyber-Bullying Prediction](Cyber-Bullying%20Prediction) |\n| Document Clustering | [Document Clustering](Document%20Clustering) |\n| Fake News Detection | [Fake News Detection](Fake%20News%20Detection) |\n| Language Detection | [Language Detection](Language%20Detection) |\n| Message Spam Filtering | [Message Spam Filtering](Message%20Spam%20Filtering) |\n| Movie Review Sentiment Analysis | [Movie Review Sentiment Analysis](Movie%20Review%20Sentiment%20Analysis) |\n| News Article Topic Classification | [News Article Topic Classification](News%20Article%20Topic%20Classification) |\n| Sarcasm Detection | [Sarcasm Detection](Sarcasm%20Detection) |\n| Sentiment Analysis | [Sentiment Analysis](Sentiment%20Analysis) |\n| Twitter Hate Speech Detection | [Twitter Hate Speech Detection](Twitter%20Hate%20Speech%20Detection) |\n\n### Finance & Business Analytics\n\n| Project Name | Link |\n|--------------|------|\n| Bankruptcy Prediction | [Bankruptcy Prediction](Bankruptcy%20Prediction) |\n| Credit Card Default Prediction | [Credit Card Default Prediction](Credit%20Card%20Default%20Prediction) |\n| Credit Card Fraud Detection | [Credit Card Fraud Detection](Credit%20Card%20Fraud%20Detection) |\n| Customer Churn | [Customer Churn](Customer%20Churn) |\n| Customer Segmentation | [Customer Segmentation](Customer%20Segmentation) |\n| Employee Attrition Prediction | [Employee Attrition Prediction](Employee%20Attrition%20Prediction) |\n| Loan Approval Prediction | [Loan Approval Prediction](Loan%20Approval%20Prediction) |\n| Mall Customer Segmentation | [Mall Customer Segmentation](Mall%20Customer%20Segmentation) |\n| Stock Price Prediction | [Stock Price Prediction](Stock%20Price%20Prediction) |\n\n### Price Prediction & Regression\n\n| Project Name | Link |\n|--------------|------|\n| Avocado Price Prediction | [Avocado Price Prediction](Avocado%20Price%20Prediction) |\n| Car Price Prediction | [Car Price Prediction](Car%20Price%20Prediction) |\n| Diamond Price Prediction | [Diamond Price Prediction](Diamond%20Price%20Prediction) |\n| Flight Price Prediction | [Flight Price Prediction](Flight%20Price%20Prediction) |\n| Gold Price Prediction | [Gold Price Prediction](Gold%20Price%20Prediction) |\n| House Price Prediction | [House Price Prediction](House%20Price%20Prediction) |\n| Insurance Cost Prediction | [Insurance Cost Prediction](Insurance%20Cost%20Prediction) |\n| Rental Prices of AirBnb | [Rental Prices of AirBnb](Rental%20Prices%20of%20AirBnb) |\n| Salary Prediction | [Salary Prediction](Salary%20Prediction) |\n\n### General Classification & Prediction\n\n| Project Name | Link |\n|--------------|------|\n| Bike Sharing Demand Prediction | [Bike Sharing Demand Prediction](Bike%20Sharing%20Demand%20Prediction) |\n| Crop Yield Prediction | [Crop Yield Prediction](Crop%20Yield%20Prediction) |\n| Energy Consumption Forecasting | [Energy Consumption Forecasting](Energy%20Consumption%20Forecasting) |\n| Fuel Efficiency Prediction | [Fuel Efficiency Prediction](Fuel%20Efficiency%20Prediction) |\n| Iris Flower Classification | [Iris Flower Classification](Iris%20Flower%20Classification) |\n| Mushroom Edibility Classification | [Mushroom Edibility Classification](Mushroom%20Edibility%20Classification) |\n| Network Intrusion Detection System | [Network Intrusion Detection System](Network%20Intrusion%20Detection%20System) |\n| Rain Prediction | [Rain Prediction](Rain%20Prediction) |\n| Student Pass-Fail Prediction | [Student Pass-Fail Prediction](Student%20Pass-Fail%20Prediction) |\n| Titanic Survival Prediction | [Titanic Survival Prediction](Titanic%20Survival%20Prediction) |\n| Water Potability Classification | [Water Potability Classification](Water%20Potability%20Classification) |\n| Wine Quality Classification | [Wine Quality Classification](Wine%20Quality%20Classification) |\n\n
+## 🤝 Contributing
 
-Get comfortable with pandas, sklearn, and basic ML workflows.
+Contributions are always welcome! If you have a new project, or if you want to improve an existing one, please refer to our [Contributing Guide](CONTRIBUTING.md).
 
-| # | Project | What You'll Learn | Category |
-|---|---------|-------------------|----------|
-| 1 | [Titanic Survival Prediction](Titanic%20Survival%20Prediction) | EDA, data cleaning, feature engineering, 7 classifiers, GridSearchCV | Classification |
-| 2 | [Iris Flower Classification](Iris%20Flower%20Classification) | Image classification with CNNs, data loading | Classification |
-| 3 | [Customer Churn](Customer%20Churn) | Logistic regression from scratch, prediction on new data | Classification |
-| 4 | [Heart Failure Prediction](Heart%20Failure%20Prediction) | Feature analysis, multiple classifiers, model evaluation | Classification |
-| 5 | [Rental Prices of AirBnb](Rental%20Prices%20of%20AirBnb) | Linear regression, outlier analysis, label encoding | Regression |
-
-### Level 2 -- Text and NLP
-
-Learn to work with text data, preprocessing pipelines, and NLP techniques.
-
-| # | Project | What You'll Learn | Category |
-|---|---------|-------------------|----------|
-| 6 | [Message Spam Filtering](Message%20Spam%20Filtering) | TF-IDF, text preprocessing, SVM classification | NLP |
-| 7 | [Cyber-Bullying Prediction](Cyber-Bullying%20Prediction) | NLP pipeline, GridSearchCV, model comparison | NLP |
-| 8 | [Sentiment Analysis](Sentiment%20Analysis) | Logistic regression from scratch, Twitter data, NLTK | NLP |
-| 9 | [AirBnb Reviews Sentimental Analysis](AirBnb%20reviews%20Sentimental%20Analysis) | Full NLP pipeline: preprocessing, ML, deep learning, LLMs | NLP |
-
-### Level 3 -- Computer Vision and Deep Learning
-
-Work with images, neural networks, and pre-trained models.
-
-| # | Project | What You'll Learn | Category |
-|---|---------|-------------------|----------|
-| 10 | [Gender Classification](Gender%20Classification) | EfficientNetV2, transfer learning, Keras | Classification |
-| 11 | [Face Detection](Face%20Detection) | Haar cascades, MTCNN, OpenCV | Computer Vision |
-| 12 | [Face Recognition](Face%20Recognition) | LBPH algorithm, real-time webcam recognition | Computer Vision |
-| 13 | [Eye Disease Detection](Eye%20Disease%20Detection) | ResNet34, data augmentation pipeline, medical imaging | Computer Vision |
-| 14 | [Alzheimer Detection](Alzheimer%20Detection) | Clinical data analysis, Random Forest on medical data | Computer Vision |
-
-### Level 4 -- Advanced Topics
-
-Tackle more complex real-world problems.
-
-| # | Project | What You'll Learn | Category |
-|---|---------|-------------------|----------|
-| 15 | [Network Intrusion Detection System](Network%20Intrusion%20Detection%20System) | Ensemble methods, XGBoost, KDD Cup dataset | Anomaly Detection |
-| 16 | [Object Detection](Object%20Detection) | YOLOv8, Faster R-CNN, RetinaNet, Detectron2 | Computer Vision |
-| 17 | [Pose Estimation](Pose%20Estimation) | YOLOv8, MediaPipe, activity classification | Computer Vision |
-| 18 | [Robotics and Computer Integrated Manufacturing](Robotics%20and%20Computer%20Integrated%20Manufacturing) | MobileNetV2, transfer learning, industrial imaging | Robotics |
-
-## All Projects
-
-| # | Project | Category | Difficulty |
-|---|---------|----------|------------|
-| 1 | [Titanic Survival Prediction](Titanic%20Survival%20Prediction) | Classification | Beginner |
-| 2 | [Iris Flower Classification](Iris%20Flower%20Classification) | Classification | Beginner |
-| 3 | [Customer Churn](Customer%20Churn) | Classification | Beginner |
-| 4 | [Heart Failure Prediction](Heart%20Failure%20Prediction) | Classification | Beginner |
-| 5 | [Rental Prices of AirBnb](Rental%20Prices%20of%20AirBnb) | Regression | Beginner |
-| 6 | [Message Spam Filtering](Message%20Spam%20Filtering) | NLP | Beginner |
-| 7 | [Cyber-Bullying Prediction](Cyber-Bullying%20Prediction) | NLP | Beginner |
-| 8 | [Sentiment Analysis](Sentiment%20Analysis) | NLP | Intermediate |
-| 9 | [AirBnb Reviews Sentimental Analysis](AirBnb%20reviews%20Sentimental%20Analysis) | NLP | Intermediate |
-| 10 | [Gender Classification](Gender%20Classification) | Classification | Intermediate |
-| 11 | [Face Detection](Face%20Detection) | Computer Vision | Intermediate |
-| 12 | [Face Recognition](Face%20Recognition) | Computer Vision | Intermediate |
-| 13 | [Eye Disease Detection](Eye%20Disease%20Detection) | Computer Vision | Intermediate |
-| 14 | [Alzheimer Detection](Alzheimer%20Detection) | Computer Vision | Intermediate |
-| 15 | [Network Intrusion Detection System](Network%20Intrusion%20Detection%20System) | Anomaly Detection | Advanced |
-| 16 | [Object Detection](Object%20Detection) | Computer Vision | Advanced |
-| 17 | [Pose Estimation](Pose%20Estimation) | Computer Vision | Advanced |
-| 18 | [Robotics and Computer Integrated Manufacturing](Robotics%20and%20Computer%20Integrated%20Manufacturing) | Robotics | Advanced |
-
-## Getting Started
-
-### Prerequisites
-
-- Python 3.9+
-- Jupyter Notebook or JupyterLab
-
-### Core Libraries
-
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
-```
-
-### Additional Libraries (by project type)
-
-| Project Type | Install |
-|-------------|---------|
-| Deep Learning | `pip install tensorflow keras` |
-| Computer Vision | `pip install opencv-python` |
-| NLP | `pip install nltk` |
-| Object Detection | `pip install ultralytics` |
-
-Each project has its own `requirements.txt` for exact dependencies:
-
-```bash
-cd "Project Folder Name"
-pip install -r requirements.txt
-jupyter notebook
-```
-
-### Quick Start
-
-```bash
-git clone https://github.com/tkarim45/Beginner-Data-Science-Projects.git
-cd Beginner-Data-Science-Projects
-
-# Pick a project and run it
-cd "Iris Flower Classification"
-pip install -r requirements.txt
-jupyter notebook
-```
-
-## Contributing
-
-Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md) before submitting a PR.
-
-**Quick rules:**
-- One project per PR
-- Include a README, requirements.txt, and working notebook
-- Host large datasets externally (>10 MB)
-- Do not commit model binaries
-
-## License
+## 📝 License
 
 This project is licensed under the [MIT License](LICENSE) -- use it freely for learning, teaching, or building.
 
 ---
-
 <p align="center">
-  If this repo helped you, consider giving it a star -- it helps others find it too.
+  If this repository helped you in your learning journey, consider giving it a ⭐!
 </p>
